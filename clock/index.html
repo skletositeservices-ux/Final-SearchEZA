@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multi-Timezone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Global Time</h1>
+            <p class="subtitle">Current Time Across Time Zones</p>
+        </header>
+
+        <div class="controls">
+            <button id="addClockBtn" class="btn btn-primary">+ Add Timezone</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+            <label for="format24">
+                <input type="checkbox" id="format24" checked>
+                24-Hour Format
+            </label>
+        </div>
+
+        <div class="clocks-container" id="clocksContainer">
+            <!-- Clocks will be generated here -->
+        </div>
+
+        <!-- Modal for adding timezone -->
+        <div id="timezoneModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Add Timezone</h2>
+                <select id="timezoneSelect">
+                    <option value="">Select a timezone...</option>
+                </select>
+                <button id="confirmBtn" class="btn btn-primary">Add</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
