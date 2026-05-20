@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "query": "{{ query }}",
+    "number_of_results": {{ results|length }},
+    "search_time": {{ search_time }},
+    "engine": "SearchEZA",
+    "version": "1.0"
+  },
+  "results": [
+    {% for result in results %}
+    {
+      "title": "{{ result.title }}",
+      "url": "{{ result.url }}",
+      "content": "{{ result.content }}",
+      {% if result.img_src %}
+      "thumbnail": "{{ result.img_src }}",
+      {% endif %}
+      {% if result.engine %}
+      "engine": "{{ result.engine }}",
+      {% endif %}
+      "positions": [{{ result.positions|join(", ") }}]
+    }
+    {% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}

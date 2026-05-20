@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SearchEZA - {{ query }}</title>
+    <link>{{ base_url }}/search?q={{ query|urlencode }}</link>
+    <description>SearchEZA search results for '{{ query }}'</description>
+    <language>en-us</language>
+    <pubDate>{{ now }}</pubDate>
+    <atom:link href="{{ base_url }}/search?q={{ query|urlencode }}&amp;format=rss" rel="self" type="application/rss+xml" />
+    
+    {% for result in results %}
+    <item>
+      <title>{{ result.title }}</title>
+      <link>{{ result.url }}</link>
+      <description>{{ result.content }}</description>
+      {% if result.engine %}
+      <source>{{ result.engine }}</source>
+      {% endif %}
+      <pubDate>{{ result.pubDate if result.pubDate else now }}</pubDate>
+      <guid>{{ result.url }}</guid>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

@@ -1,0 +1,60 @@
+# SearchEZA Configuration
+# Main settings file for SearchEZA deployment
+
+server:
+  # Server configuration
+  port: 8080
+  bind_address: 127.0.0.1
+  secret_key: "change-me-to-a-random-string"
+  debug: false
+  base_url: false
+  image_proxy: true
+  public_instance: false
+
+search:
+  # Search configuration
+  safe_search: moderate
+  autocomplete: google
+  autocomplete_min: 4
+  default_lang: en
+  autocomplete_method: prefix
+  enable_doi_resolver: false
+
+ui:
+  # User Interface settings
+  theme: simple
+  static_use_cdn: false
+  infinite_scroll: false
+  query_in_title: false
+  default_locale: en
+  results_on_new_tab: false
+  search_on_category_select: true
+  hotkeys: vim
+
+output_formats:
+  # Enable output formats
+  json: true
+  csv: true
+  rss: true
+  html: true
+
+logging:
+  # Logging configuration
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: logs/searcheza.log
+
+cache:
+  # Redis cache configuration (optional)
+  cache_type: null  # Set to 'redis' if Redis is available
+  # redis_url: "redis://localhost:6379/0"
+
+session:
+  # Session configuration
+  session_timeout: 3600
+  cookie_name: "searcheza_session"
+
+api:
+  # API rate limiting (optional)
+  rate_limit: 100  # requests per minute
+  rate_limit_window: 60  # seconds

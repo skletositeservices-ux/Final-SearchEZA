@@ -1,0 +1,174 @@
+# SearchEZA Engines Configuration
+# Define which search engines to use and their settings
+
+engines:
+  # DuckDuckGo - Privacy-focused
+  - name: duckduckgo
+    engine: duckduckgo
+    shortcut: ddg
+    disabled: false
+    categories: general
+    timeout: 4.0
+
+  # Brave Search
+  - name: brave
+    engine: brave
+    shortcut: br
+    disabled: false
+    categories: general
+    timeout: 4.0
+
+  # Bing
+  - name: bing
+    engine: bing
+    shortcut: bi
+    disabled: false
+    categories: general
+    timeout: 5.0
+
+  # Startpage
+  - name: startpage
+    engine: startpage
+    shortcut: sp
+    disabled: false
+    categories: general
+    timeout: 5.0
+
+  # Wikipedia
+  - name: wikipedia
+    engine: wikipedia
+    shortcut: wp
+    disabled: false
+    categories: general
+    timeout: 3.0
+
+  # Wikidata
+  - name: wikidata
+    engine: wikidata
+    shortcut: wd
+    disabled: false
+    categories: general
+    timeout: 4.0
+
+  # Google (use with caution for privacy)
+  - name: google
+    engine: google
+    shortcut: g
+    disabled: true  # Disabled by default for privacy
+    categories: general, images
+    timeout: 5.0
+    # Uncomment and set API key if needed:
+    # api_key: "your-google-api-key"
+
+  # YouTube
+  - name: youtube
+    engine: youtube
+    shortcut: yt
+    disabled: false
+    categories: videos
+    timeout: 4.0
+
+  # DuckDuckGo Images
+  - name: duckduckgo_images
+    engine: duckduckgo_images
+    shortcut: duckduckgo img
+    disabled: false
+    categories: images
+    timeout: 4.0
+
+  # Bing Images
+  - name: bing_images
+    engine: bing_images
+    shortcut: bing img
+    disabled: false
+    categories: images
+    timeout: 5.0
+
+  # Google Scholar
+  - name: google_scholar
+    engine: google_scholar
+    shortcut: scholar
+    disabled: false
+    categories: research
+    timeout: 5.0
+
+  # ArXiv
+  - name: arxiv
+    engine: arxiv
+    shortcut: arx
+    disabled: false
+    categories: research
+    timeout: 4.0
+
+  # Pubmed
+  - name: pubmed
+    engine: pubmed
+    shortcut: med
+    disabled: false
+    categories: research
+    timeout: 4.0
+
+  # CORE
+  - name: core
+    engine: core
+    shortcut: core
+    disabled: false
+    categories: research
+    timeout: 4.0
+
+  # Reddit
+  - name: reddit
+    engine: reddit
+    shortcut: reddit
+    disabled: false
+    categories: social
+    timeout: 4.0
+
+  # GitHub
+  - name: github
+    engine: github
+    shortcut: gh
+    disabled: false
+    categories: it
+    timeout: 4.0
+
+  # Spotify
+  - name: spotify
+    engine: spotify
+    shortcut: sp
+    disabled: true  # Disabled by default (may require API key)
+    categories: music
+    timeout: 4.0
+
+  # OpenStreetMap
+  - name: openstreetmap
+    engine: openstreetmap
+    shortcut: osm
+    disabled: false
+    categories: map
+    timeout: 4.0
+
+# Category configuration
+categories:
+  general:
+    - duckduckgo
+    - brave
+    - bing
+    - startpage
+    - wikipedia
+  images:
+    - duckduckgo_images
+    - bing_images
+  videos:
+    - youtube
+  research:
+    - google_scholar
+    - arxiv
+    - pubmed
+    - core
+  social:
+    - reddit
+  it:
+    - github
+  map:
+    - openstreetmap

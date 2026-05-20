@@ -1,0 +1,4 @@
+Title,URL,Content,Engine,Positions
+{% for result in results %}
+"{{ result.title }}","{{ result.url }}","{{ result.content }}","{{ result.engine }}","{{ result.positions|join('; ') }}"
+{% endfor %}
